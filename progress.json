@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:36:46.820Z",
+  "generated_at": "2026-11-28T10:36:49.166Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -194,6 +194,67 @@
       "last_pushed_at": "2026-11-11T13:52:13.804Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:76": {
+      "kind": "problem",
+      "id": "76",
+      "title": "Calculate Cosine Similarity Between Vectors",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/76",
+      "path": "problems/0076-calculate-cosine-similarity-between-vectors",
+      "first_solved_at": "2026-11-12T03:51:26.750Z",
+      "last_pushed_at": "2026-11-12T03:51:26.750Z",
+      "language": "python",
+      "lines": 17
+    },
+    "math:1": {
+      "kind": "math",
+      "id": "1",
+      "title": "Derivatives and Gradients",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/1",
+      "path": "math/0001-derivatives-and-gradients",
+      "first_solved_at": "2026-11-12T10:45:21.632Z",
+      "last_pushed_at": "2026-11-12T10:45:21.632Z"
+    },
+    "math:5": {
+      "kind": "math",
+      "id": "5",
+      "title": "Gradient Descent Updates",
+      "difficulty": "easy",
+      "category": "Calculus for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/5",
+      "path": "math/0005-gradient-descent-updates",
+      "first_solved_at": "2026-11-12T11:58:36.742Z",
+      "last_pushed_at": "2026-11-12T11:58:36.742Z"
+    },
+    "problem:116": {
+      "kind": "problem",
+      "id": "116",
+      "title": "Derivative of a Polynomial",
+      "difficulty": "easy",
+      "category": "Calculus",
+      "url": "https://www.deep-ml.com/problems/116",
+      "path": "problems/0116-derivative-of-a-polynomial",
+      "first_solved_at": "2026-11-12T12:04:52.266Z",
+      "last_pushed_at": "2026-11-12T12:04:52.266Z",
+      "language": "python",
+      "lines": 5
+    },
+    "problem:308": {
+      "kind": "problem",
+      "id": "308",
+      "title": "Gradient Direction and Magnitude",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/308",
+      "path": "problems/0308-gradient-direction-and-magnitude",
+      "first_solved_at": "2026-11-12T13:39:14.582Z",
+      "last_pushed_at": "2026-11-12T13:39:14.582Z",
+      "language": "python",
+      "lines": 32
     }
   }
 }
