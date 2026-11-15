@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:36:51.362Z",
+  "generated_at": "2026-11-28T10:36:53.485Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -268,6 +268,65 @@
       "last_pushed_at": "2026-11-14T11:48:05.860Z",
       "language": "python",
       "lines": 51
+    },
+    "problem:15": {
+      "kind": "problem",
+      "id": "15",
+      "title": "Linear Regression Using Gradient Descent",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/15",
+      "path": "problems/0015-linear-regression-using-gradient-descent",
+      "first_solved_at": "2026-11-15T06:25:37.924Z",
+      "last_pushed_at": "2026-11-15T06:25:37.924Z",
+      "language": "python",
+      "lines": 32
+    },
+    "math:18": {
+      "kind": "math",
+      "id": "18",
+      "title": "Descriptive Statistics",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/18",
+      "path": "math/0018-descriptive-statistics",
+      "first_solved_at": "2026-11-15T07:48:03.019Z",
+      "last_pushed_at": "2026-11-15T07:48:03.019Z"
+    },
+    "math:19": {
+      "kind": "math",
+      "id": "19",
+      "title": "Probability Fundamentals",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/19",
+      "path": "math/0019-probability-fundamentals",
+      "first_solved_at": "2026-11-15T11:35:53.418Z",
+      "last_pushed_at": "2026-11-15T11:35:53.418Z"
+    },
+    "math:33": {
+      "kind": "math",
+      "id": "33",
+      "title": "Expectation and Variance Algebra",
+      "difficulty": "easy",
+      "category": "Probability and Statistics for Machine Learning",
+      "url": "https://www.deep-ml.com/math-problems/33",
+      "path": "math/0033-expectation-and-variance-algebra",
+      "first_solved_at": "2026-11-15T13:18:18.148Z",
+      "last_pushed_at": "2026-11-15T13:18:18.148Z"
+    },
+    "problem:78": {
+      "kind": "problem",
+      "id": "78",
+      "title": "Descriptive Statistics Calculator",
+      "difficulty": "easy",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/78",
+      "path": "problems/0078-descriptive-statistics-calculator",
+      "first_solved_at": "2026-11-15T14:10:08.059Z",
+      "last_pushed_at": "2026-11-15T14:10:08.059Z",
+      "language": "python",
+      "lines": 43
     }
   }
 }
