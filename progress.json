@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:37:02.570Z",
+  "generated_at": "2026-11-28T10:37:04.730Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -523,6 +523,19 @@
       "path": "problems/0127-find-captain-redbeard-s-hidden-treasure",
       "first_solved_at": "2026-11-24T07:00:12.109Z",
       "last_pushed_at": "2026-11-24T07:00:12.109Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:36": {
+      "kind": "problem",
+      "id": "36",
+      "title": "Calculate Accuracy Score",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/36",
+      "path": "problems/0036-calculate-accuracy-score",
+      "first_solved_at": "2026-11-25T09:19:09.245Z",
+      "last_pushed_at": "2026-11-25T09:19:09.245Z",
       "language": "python",
       "lines": 12
     }
