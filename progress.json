@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:37:06.869Z",
+  "generated_at": "2026-11-28T10:37:09.164Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -10,7 +10,7 @@
       "url": "https://www.deep-ml.com/math-problems/7",
       "path": "math/0007-vector-operations",
       "first_solved_at": "2026-11-01T11:34:39.344Z",
-      "last_pushed_at": "2026-11-01T11:34:39.344Z"
+      "last_pushed_at": "2026-11-28T10:37:09.161Z"
     },
     "math:9": {
       "kind": "math",
@@ -21,7 +21,7 @@
       "url": "https://www.deep-ml.com/math-problems/9",
       "path": "math/0009-matrix-basics",
       "first_solved_at": "2026-11-02T04:35:36.692Z",
-      "last_pushed_at": "2026-11-02T04:35:36.692Z"
+      "last_pushed_at": "2026-11-28T10:37:09.161Z"
     },
     "math:10": {
       "kind": "math",
@@ -32,7 +32,7 @@
       "url": "https://www.deep-ml.com/math-problems/10",
       "path": "math/0010-matrix-multiplication",
       "first_solved_at": "2026-11-02T05:13:20.738Z",
-      "last_pushed_at": "2026-11-02T05:13:20.738Z"
+      "last_pushed_at": "2026-11-28T10:37:09.161Z"
     },
     "problem:83": {
       "kind": "problem",
@@ -95,7 +95,7 @@
       "url": "https://www.deep-ml.com/math-problems/12",
       "path": "math/0012-inverse-and-rank",
       "first_solved_at": "2026-11-03T12:17:03.334Z",
-      "last_pushed_at": "2026-11-03T12:17:03.334Z"
+      "last_pushed_at": "2026-11-28T10:37:09.161Z"
     },
     "math:409": {
       "kind": "math",
@@ -106,7 +106,7 @@
       "url": "https://www.deep-ml.com/math-problems/409",
       "path": "math/0409-schur-complements-and-the-partitioned-inverse",
       "first_solved_at": "2026-11-05T11:41:09.232Z",
-      "last_pushed_at": "2026-11-05T11:41:09.232Z"
+      "last_pushed_at": "2026-11-28T10:37:09.161Z"
     },
     "math:410": {
       "kind": "math",
@@ -117,7 +117,7 @@
       "url": "https://www.deep-ml.com/math-problems/410",
       "path": "math/0410-woodbury-sherman-morrison-and-the-matrix-determinant-lemma",
       "first_solved_at": "2026-11-06T05:57:07.426Z",
-      "last_pushed_at": "2026-11-06T05:57:07.426Z"
+      "last_pushed_at": "2026-11-28T10:37:09.161Z"
     },
     "problem:8": {
       "kind": "problem",
@@ -154,7 +154,7 @@
       "url": "https://www.deep-ml.com/math-problems/8",
       "path": "math/0008-vector-norms-and-linear-independence",
       "first_solved_at": "2026-11-11T12:57:15.828Z",
-      "last_pushed_at": "2026-11-11T12:57:15.828Z"
+      "last_pushed_at": "2026-11-28T10:37:09.161Z"
     },
     "problem:121": {
       "kind": "problem",
@@ -217,7 +217,7 @@
       "url": "https://www.deep-ml.com/math-problems/1",
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-11-12T10:45:21.632Z",
-      "last_pushed_at": "2026-11-12T10:45:21.632Z"
+      "last_pushed_at": "2026-11-28T10:37:09.161Z"
     },
     "math:5": {
       "kind": "math",
@@ -228,7 +228,7 @@
       "url": "https://www.deep-ml.com/math-problems/5",
       "path": "math/0005-gradient-descent-updates",
       "first_solved_at": "2026-11-12T11:58:36.742Z",
-      "last_pushed_at": "2026-11-12T11:58:36.742Z"
+      "last_pushed_at": "2026-11-28T10:37:09.161Z"
     },
     "problem:116": {
       "kind": "problem",
@@ -291,7 +291,7 @@
       "url": "https://www.deep-ml.com/math-problems/18",
       "path": "math/0018-descriptive-statistics",
       "first_solved_at": "2026-11-15T07:48:03.019Z",
-      "last_pushed_at": "2026-11-15T07:48:03.019Z"
+      "last_pushed_at": "2026-11-28T10:37:09.161Z"
     },
     "math:19": {
       "kind": "math",
@@ -302,7 +302,7 @@
       "url": "https://www.deep-ml.com/math-problems/19",
       "path": "math/0019-probability-fundamentals",
       "first_solved_at": "2026-11-15T11:35:53.418Z",
-      "last_pushed_at": "2026-11-15T11:35:53.418Z"
+      "last_pushed_at": "2026-11-28T10:37:09.161Z"
     },
     "math:33": {
       "kind": "math",
@@ -313,7 +313,7 @@
       "url": "https://www.deep-ml.com/math-problems/33",
       "path": "math/0033-expectation-and-variance-algebra",
       "first_solved_at": "2026-11-15T13:18:18.148Z",
-      "last_pushed_at": "2026-11-15T13:18:18.148Z"
+      "last_pushed_at": "2026-11-28T10:37:09.161Z"
     },
     "problem:78": {
       "kind": "problem",
@@ -376,7 +376,7 @@
       "url": "https://www.deep-ml.com/math-problems/11",
       "path": "math/0011-determinants-and-trace",
       "first_solved_at": "2026-11-16T02:18:34.748Z",
-      "last_pushed_at": "2026-11-16T02:18:34.748Z"
+      "last_pushed_at": "2026-11-28T10:37:09.161Z"
     },
     "math:13": {
       "kind": "math",
@@ -387,7 +387,7 @@
       "url": "https://www.deep-ml.com/math-problems/13",
       "path": "math/0013-solving-linear-systems",
       "first_solved_at": "2026-11-16T02:30:11.815Z",
-      "last_pushed_at": "2026-11-16T02:30:11.815Z"
+      "last_pushed_at": "2026-11-28T10:37:09.161Z"
     },
     "math:14": {
       "kind": "math",
@@ -398,7 +398,7 @@
       "url": "https://www.deep-ml.com/math-problems/14",
       "path": "math/0014-orthogonality-and-projections",
       "first_solved_at": "2026-11-16T07:47:01.214Z",
-      "last_pushed_at": "2026-11-16T07:47:01.214Z"
+      "last_pushed_at": "2026-11-28T10:37:09.161Z"
     },
     "math:17": {
       "kind": "math",
@@ -409,7 +409,7 @@
       "url": "https://www.deep-ml.com/math-problems/17",
       "path": "math/0017-covariance-and-correlation",
       "first_solved_at": "2026-11-16T11:42:54.197Z",
-      "last_pushed_at": "2026-11-16T11:42:54.197Z"
+      "last_pushed_at": "2026-11-28T10:37:09.161Z"
     },
     "problem:195": {
       "kind": "problem",
@@ -433,7 +433,7 @@
       "url": "https://www.deep-ml.com/math-problems/2",
       "path": "math/0002-multivariate-calculus",
       "first_solved_at": "2026-11-21T10:52:01.845Z",
-      "last_pushed_at": "2026-11-21T10:52:01.845Z"
+      "last_pushed_at": "2026-11-28T10:37:09.161Z"
     },
     "problem:3": {
       "kind": "problem",
@@ -561,7 +561,7 @@
       "url": "https://www.deep-ml.com/math-problems/130",
       "path": "math/0130-why-minibatches-gradient-variance-vs-batch-size",
       "first_solved_at": "2026-11-26T07:00:06.638Z",
-      "last_pushed_at": "2026-11-26T07:00:06.638Z"
+      "last_pushed_at": "2026-11-28T10:37:09.161Z"
     },
     "problem:30": {
       "kind": "problem",
