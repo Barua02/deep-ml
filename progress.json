@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:15:02.553Z",
+  "generated_at": "2026-12-26T04:16:30.484Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -612,6 +612,19 @@
       "path": "problems/1103-filter-rows-with-where",
       "first_solved_at": "2026-12-26T04:15:01.003Z",
       "last_pushed_at": "2026-12-26T04:15:01.003Z",
+      "language": "sql",
+      "lines": 5
+    },
+    "problem:1104": {
+      "kind": "problem",
+      "id": "1104",
+      "title": "Sort results with ORDER BY",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1104",
+      "path": "problems/1104-sort-results-with-order-by",
+      "first_solved_at": "2026-12-26T04:16:28.805Z",
+      "last_pushed_at": "2026-12-26T04:16:28.805Z",
       "language": "sql",
       "lines": 5
     }
