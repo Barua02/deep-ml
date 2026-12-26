@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**52** solved · 34 problems · 0 labs · 18 math · 0 intuition
+**53** solved · 35 problems · 0 labs · 18 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -39,6 +39,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-11-23 | [solution](problems/0024-single-neuron) |
 | [Sort results with ORDER BY](https://www.deep-ml.com/problems/1104) | easy | 2026-12-26 | [solution](problems/1104-sort-results-with-order-by) |
 | [Tensor Puzzle: Ones Vector from First Principles](https://www.deep-ml.com/problems/1268) | easy | 2026-11-10 | [solution](problems/1268-tensor-puzzle-ones-vector-from-first-principles) |
+| [Top N with LIMIT](https://www.deep-ml.com/problems/1106) | easy | 2026-12-26 | [solution](problems/1106-top-n-with-limit) |
 | [Transpose of a Matrix](https://www.deep-ml.com/problems/2) | easy | 2026-11-03 | [solution](problems/0002-transpose-of-a-matrix) |
 | [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-11-11 | [solution](problems/0121-vector-element-wise-sum) |
 | [Vector Norms (L1/L2/L-inf) and the Frobenius Norm](https://www.deep-ml.com/problems/328) | easy | 2026-11-11 | [solution](problems/0328-vector-norms-l1-l2-l-inf-and-the-frobenius-norm) |
