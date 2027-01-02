@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T00:14:56.532Z",
+  "generated_at": "2027-01-02T00:05:39.050Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -705,6 +705,19 @@
       "last_pushed_at": "2026-12-28T00:14:54.963Z",
       "language": "sql",
       "lines": 11
+    },
+    "problem:1109": {
+      "kind": "problem",
+      "id": "1109",
+      "title": "Your first JOIN",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/1109",
+      "path": "problems/1109-your-first-join",
+      "first_solved_at": "2027-01-02T00:05:37.936Z",
+      "last_pushed_at": "2027-01-02T00:05:37.936Z",
+      "language": "sql",
+      "lines": 9
     }
   }
 }
