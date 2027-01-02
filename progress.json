@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:05:39.050Z",
+  "generated_at": "2027-01-02T06:49:13.638Z",
   "items": {
     "math:7": {
       "kind": "math",
@@ -718,6 +718,19 @@
       "last_pushed_at": "2027-01-02T00:05:37.936Z",
       "language": "sql",
       "lines": 9
+    },
+    "problem:2330": {
+      "kind": "problem",
+      "id": "2330",
+      "title": "Keep Every Row with LEFT JOIN",
+      "difficulty": "easy",
+      "category": "Sql",
+      "url": "https://www.deep-ml.com/problems/2330",
+      "path": "problems/2330-keep-every-row-with-left-join",
+      "first_solved_at": "2027-01-02T06:49:10.153Z",
+      "last_pushed_at": "2027-01-02T06:49:10.153Z",
+      "language": "sql",
+      "lines": 11
     }
   }
 }
